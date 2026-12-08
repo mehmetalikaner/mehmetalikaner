@@ -10,7 +10,10 @@
 <samp><b>CONTRIBUTIONS</b></samp>
 
 <!-- PRS:START -->
-<samp>0 merged · 3 in review</samp><br>
+<samp>3 merged · 8 in review</samp><br>
+<samp>merged&nbsp;&nbsp;&nbsp;<a href="https://github.com/FEAScript/FEAScript-core/pull/211">FEAScript/FEAScript-core#211</a>&nbsp;Add manufactured-solution test for the general form PDE</samp><br>
+<samp>merged&nbsp;&nbsp;&nbsp;<a href="https://github.com/omarelshamy25x/shamy-hijri/pull/91">omarelshamy25x/shamy-hijri#91</a>&nbsp;fix: reject bool and non-int year in year_length</samp><br>
+<samp>merged&nbsp;&nbsp;&nbsp;<a href="https://github.com/hannahro15/Musical-Match-Saga/pull/398">hannahro15/Musical-Match-Saga#398</a>&nbsp;Close game dialogs when going back to the home screen</samp><br>
 <!-- PRS:END -->
 
 <a href="https://github.com/VefkHQ"><img src="./b-vefkhq.png" alt="VefkHQ" height="28"></a>&nbsp;
