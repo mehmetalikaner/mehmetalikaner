@@ -1,12 +1,18 @@
-<img src="./head.gif" alt="AI-Assisted Developer · Open Source at VefkHQ" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img src="./header-light.svg" width="100%" alt="Mehmet Ali Kaner, open source contributor at VefkHQ">
+</picture>
 
-<samp><b>MEHMET ALI KANER</b>&nbsp;&nbsp;|&nbsp;&nbsp;AI-Assisted Development &amp; Open Source</samp>
+### About
 
-<samp>team&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/VefkHQ">VefkHQ</a>: the software arm of <a href="https://vefkmedia.com">VEFK</a></samp><br>
-<samp>work&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bug fixes · tests · docs for open-source projects, built with Claude Code</samp><br>
-<samp>collab&nbsp;&nbsp;&nbsp;<a href="mailto:collaboration@vefkmedia.com">collaboration@vefkmedia.com</a></samp>
+- I fix bugs, add tests and improve docs in open-source projects.
+- I'm part of [VefkHQ](https://github.com/VefkHQ), the software arm of [VEFK](https://vefkmedia.com).
+- Reach me at collaboration@vefkmedia.com
 
-<a href="https://github.com/VefkHQ"><img src="./b-vefkhq.png" alt="VefkHQ" height="28"></a>&nbsp;
-<a href="https://vefkmedia.com"><img src="./b-vefk.png" alt="vefkmedia.com" height="28"></a>
+### Recently merged
 
-<img src="./foot.gif" alt="" width="100%">
+<!-- PRS:START -->
+_My first contributions are on the way._
+<!-- PRS:END -->
+
+<sub>This list updates itself every day.</sub>

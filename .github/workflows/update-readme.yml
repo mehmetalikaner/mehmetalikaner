@@ -1,0 +1,47 @@
+name: Update recently merged PRs
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch merged PRs to other people's projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh search prs --author=mehmetalikaner --merged --sort=created --order=desc --limit 30 \
+            --json repository,title,url \
+            --jq '[.[] | select((.repository.nameWithOwner | startswith("mehmetalikaner/")) or (.repository.nameWithOwner | startswith("VefkHQ/")) | not)][:8][]
+                  | "- [\(.repository.nameWithOwner)](\(.url)): \(.title)"' > prs.md
+          cat prs.md
+
+      - name: Write the list into README
+        run: |
+          python3 - <<'EOF'
+          import re
+          prs = open("prs.md").read().strip()
+          if not prs:
+              print("No merged PRs yet; README left as is."); raise SystemExit(0)
+          readme = open("README.md").read()
+          new = re.sub(r"(<!-- PRS:START -->\n).*?(\n<!-- PRS:END -->)",
+                       lambda m: m.group(1) + prs + m.group(2), readme, flags=re.S)
+          open("README.md", "w").write(new)
+          EOF
+          rm prs.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then echo "No change."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update recently merged PRs"
+          git push
