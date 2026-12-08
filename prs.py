@@ -1,10 +1,9 @@
 """Write my pull requests to other people's projects into README.md.
 
 Runs daily from .github/workflows/update-readme.yml. Needs the gh CLI.
-Lists merged PRs and counts open ones (closed-unmerged are skipped) between the
+Counts merged and open PRs (closed-unmerged are skipped) between the
 <!-- PRS:START --> and <!-- PRS:END --> markers.
 """
-import html
 import json
 import re
 import subprocess
@@ -38,15 +37,9 @@ def fetch():
 
 
 def render(prs):
-    merged = [p for p in prs if p["merged"]]
-    opened = [p for p in prs if not p["merged"]]
-    lines = [f"<samp>{len(merged)} merged · {len(opened)} in review</samp><br>"]
-    for p in merged[:SHOW]:
-        tag = "merged&nbsp;&nbsp;&nbsp;"
-        repo = p["repository"]["nameWithOwner"]
-        title = html.escape(p["title"])
-        lines.append(f'<samp>{tag}<a href="{p["url"]}">{repo}#{p["number"]}</a>&nbsp;{title}</samp><br>')
-    return "\n".join(lines)
+    merged = sum(1 for p in prs if p["merged"])
+    review = len(prs) - merged
+    return f"<samp>{merged} merged · {review} in review</samp><br>"
 
 
 def main():
