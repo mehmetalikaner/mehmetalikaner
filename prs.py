@@ -55,8 +55,8 @@ def main():
         print("No PRs yet; README left as is.")
         return
     readme = open("README.md", encoding="utf-8").read()
-    new = re.sub(r"(<!-- PRS:START -->\n).*?(\n<!-- PRS:END -->)",
-                 lambda m: m.group(1) + render(prs) + m.group(2), readme, flags=re.S)
+    new = re.sub(r"(<!-- PRS:START -->\n).*?(<!-- PRS:END -->)",
+                 lambda m: m.group(1) + render(prs) + "\n" + m.group(2), readme, flags=re.S)
     open("README.md", "w", encoding="utf-8").write(new)
     print(render(prs))
 
