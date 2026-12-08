@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img src="./header-light.svg" width="100%" alt="Mehmet Ali Kaner, open source contributor at VefkHQ">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.gif">
+  <img src="./header-light.gif" width="100%" alt="Mehmet Ali Kaner, open source contributor at VefkHQ">
 </picture>
 
 ### About
