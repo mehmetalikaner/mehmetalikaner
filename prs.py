@@ -10,7 +10,6 @@ import subprocess
 
 USER = "mehmetalikaner"
 SKIP_OWNERS = {USER.lower(), "vefkhq"}
-SHOW = 10
 
 QUERY = """
 query($q: String!) {
