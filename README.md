@@ -11,9 +11,6 @@
 
 <!-- PRS:START -->
 <samp>0 merged · 3 in review</samp><br>
-<samp>review&nbsp;&nbsp;&nbsp;<a href="https://github.com/AungPyaeSoneUCS/Mini_Game/pull/9">AungPyaeSoneUCS/Mini_Game#9</a>&nbsp;fix: allow pinch-to-zoom by removing maximumScale from viewport</samp><br>
-<samp>review&nbsp;&nbsp;&nbsp;<a href="https://github.com/permitzip/mutinybim/pull/727">permitzip/mutinybim#727</a>&nbsp;fix(bim-script): refuse unknown options in building.stair</samp><br>
-<samp>review&nbsp;&nbsp;&nbsp;<a href="https://github.com/jannskiee/floe/pull/1107">jannskiee/floe#1107</a>&nbsp;fix(client): expose the Download All and ZIP bar as a progress bar</samp><br>
 <!-- PRS:END -->
 
 <a href="https://github.com/VefkHQ"><img src="./b-vefkhq.png" alt="VefkHQ" height="28"></a>&nbsp;
