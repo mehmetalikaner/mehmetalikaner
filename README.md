@@ -1,18 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.gif">
-  <img src="./header-light.gif" width="100%" alt="Mehmet Ali Kaner, open source contributor at VefkHQ">
-</picture>
+<img src="./head.gif" alt="Open Source Contributor · VefkHQ" width="100%">
 
-### About
+<samp><b>MEHMET ALI KANER</b>&nbsp;&nbsp;|&nbsp;&nbsp;Open Source Contributor</samp>
 
-- I fix bugs, add tests and improve docs in open-source projects.
-- I'm part of [VefkHQ](https://github.com/VefkHQ), the software arm of [VEFK](https://vefkmedia.com).
-- Reach me at collaboration@vefkmedia.com
+<samp>team&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/VefkHQ">VefkHQ</a>: the software arm of <a href="https://vefkmedia.com">VEFK</a></samp><br>
+<samp>work&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bug fixes · tests · docs for open-source projects</samp><br>
+<samp>collab&nbsp;&nbsp;&nbsp;<a href="mailto:collaboration@vefkmedia.com">collaboration@vefkmedia.com</a></samp>
 
-### Recently merged
+<a href="https://github.com/VefkHQ"><img src="./b-vefkhq.png" alt="VefkHQ" height="28"></a>&nbsp;
+<a href="https://vefkmedia.com"><img src="./b-vefk.png" alt="vefkmedia.com" height="28"></a>
 
-<!-- PRS:START -->
-_My first contributions are on the way._
-<!-- PRS:END -->
-
-<sub>This list updates itself every day.</sub>
+<img src="./foot.gif" alt="" width="100%">
