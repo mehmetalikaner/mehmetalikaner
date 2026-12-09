@@ -10,7 +10,7 @@
 <samp><b>CONTRIBUTIONS</b></samp>
 
 <!-- PRS:START -->
-<samp>5 merged · 6 in review</samp><br>
+<samp>6 merged · 5 in review</samp><br>
 <!-- PRS:END -->
 
 <a href="https://github.com/VefkHQ"><img src="./b-vefkhq.png" alt="VefkHQ" height="28"></a>&nbsp;
